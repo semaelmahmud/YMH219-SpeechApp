@@ -98,3 +98,7 @@ Bkz. [TEST_REPORT.md](TEST_REPORT.md) — 13/13 otomatik test geçti (gerçek Wi
 - **Öğrenci No:** 250541618
 - **E-posta:** 250541618@firat.edu.tr
 - **Ders:** Nesne Tabanlı Programlama (YMH 219)
+
+## Yapay Zekâ Kullanımı
+
+Bu projenin geliştirilmesinde yapay zekâ asistanı **Claude (Anthropic)** kullanılmıştır. Kodun büyük bölümü, README ve test raporu Claude yardımıyla hazırlanmıştır. Proje tarafımdan Windows üzerinde Visual Studio ile derlenmiş, çalıştırılmış ve test edilmiştir; test sonuçları ve ekran görüntüleri bu çalıştırmalardan alınmıştır.
